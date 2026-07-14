@@ -1,0 +1,1 @@
+This project will contain everything i learn about react native, mobile app development, and publishing apps on google play store and app store. this will truly be an amazing journey for me.
